@@ -1,6 +1,6 @@
 # Data Science Competitions
 
-A curated collection of **12 machine learning & data science competition solutions (2019–2023)**, organized by **problem domain** with the **competition year** prefixed on every folder.
+A curated collection of **13 machine learning & data science competition solutions (2019–2023)**, organized by **problem domain** with the **competition year** prefixed on every folder.
 
 > **Note:** This repository was expanded from **`COVID-19-Tweet-Classification-using-Roberta-and-Bert-Simple-Transformers`** (Rank 1 / 216). That original solution now lives in [`nlp/2020_zindi_covid19_tweet_classification/`](./nlp/2020_zindi_covid19_tweet_classification/).
 
@@ -10,6 +10,7 @@ A curated collection of **12 machine learning & data science competition solutio
 
 | Year | Domain | Competition | Platform / Host | Result | Task & Metric | Primary Models |
 |---:|---|---|---|---|---|---|
+| 2023 | **Regression** | [5G Energy Consumption Modelling](./regression/2023_itu_5g_energy_consumption/) | ITU AI/ML in 5G Challenge / Zindi *(Team Farzi Data Scientists)* | **Private Rank 1** *(WMAPE: 0.0435)* | Regression — Cross-device generalization (WMAPE) | Keras ANN, FastAI ANN, SHAP |
 | 2023 | **Classification** | [ITU Fault Impact Analysis](./classification/2023_itu_fault_impact_analysis/) | ITU AI/ML in 5G Challenge / Zindi | **Private LB F1: 0.7545** *(best single LGBM: 0.7661)* | Binary classification — RAN Fault Impact (F1) | LightGBM, CatBoost, XGBoost, HistGradientBoosting |
 | 2020 | **NLP** | [COVID-19 Tweet Classification](./nlp/2020_zindi_covid19_tweet_classification/) | Zindi (`#ZindiWeekendz`) | **Rank 1 / 216** | Text classification (Log Loss) | `roberta-large`, `bert-large` (`simpletransformers`) |
 | 2019 | **Classification** | [Amex Analyze This 2019](./classification/2019_amex_analyze_this/) | American Express *(Team KMAnalytica)* | **AIR 1 / 1,500+** | Multiclass classification — Fraud Risk | XGBoost, AdaBoost, GradientBoosting, VotingClassifier |
@@ -44,7 +45,8 @@ data_science_competitions/
 │   ├── 2020_bain_women_ds_hackathon/
 │   └── 2020_ltfs_finhack_2/
 └── regression/
-    └── 2020_machinehack_chartbusters_popularity/
+    ├── 2020_machinehack_chartbusters_popularity/
+    └── 2023_itu_5g_energy_consumption/
 ```
 
 Each competition directory contains:
