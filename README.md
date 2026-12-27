@@ -1,6 +1,6 @@
 # Data Science Competitions
 
-A curated collection of **11 machine learning & data science competition solutions (2019–2021)**, organized by **problem domain** with the **competition year** prefixed on every folder.
+A curated collection of **12 machine learning & data science competition solutions (2019–2023)**, organized by **problem domain** with the **competition year** prefixed on every folder.
 
 > **Note:** This repository was expanded from **`COVID-19-Tweet-Classification-using-Roberta-and-Bert-Simple-Transformers`** (Rank 1 / 216). That original solution now lives in [`nlp/2020_zindi_covid19_tweet_classification/`](./nlp/2020_zindi_covid19_tweet_classification/).
 
@@ -10,6 +10,7 @@ A curated collection of **11 machine learning & data science competition solutio
 
 | Year | Domain | Competition | Platform / Host | Result | Task & Metric | Primary Models |
 |---:|---|---|---|---|---|---|
+| 2023 | **Classification** | [ITU Fault Impact Analysis](./classification/2023_itu_fault_impact_analysis/) | ITU AI/ML in 5G Challenge / Zindi | **Private LB F1: 0.7545** *(best single LGBM: 0.7661)* | Binary classification — RAN Fault Impact (F1) | LightGBM, CatBoost, XGBoost, HistGradientBoosting |
 | 2020 | **NLP** | [COVID-19 Tweet Classification](./nlp/2020_zindi_covid19_tweet_classification/) | Zindi (`#ZindiWeekendz`) | **Rank 1 / 216** | Text classification (Log Loss) | `roberta-large`, `bert-large` (`simpletransformers`) |
 | 2019 | **Classification** | [Amex Analyze This 2019](./classification/2019_amex_analyze_this/) | American Express *(Team KMAnalytica)* | **AIR 1 / 1,500+** | Multiclass classification — Fraud Risk | XGBoost, AdaBoost, GradientBoosting, VotingClassifier |
 | 2019 | **Classification** | [Predicting Food Delivery Time](./classification/2019_machinehack_food_delivery_time/) | IMS Proschool / MachineHack | **AIR 2 / 1,400+** | Multiclass classification | CatBoost (Stratified 5-Fold, Max Voting) |
@@ -37,7 +38,8 @@ data_science_competitions/
 │   ├── 2019_zs_data_science_challenge/
 │   ├── 2021_av_jobathon_mar/
 │   ├── 2021_av_jobathon_may/
-│   └── 2021_ltfs_finhack_3/
+│   ├── 2021_ltfs_finhack_3/
+│   └── 2023_itu_fault_impact_analysis/
 ├── time_series_forecasting/
 │   ├── 2020_bain_women_ds_hackathon/
 │   └── 2020_ltfs_finhack_2/
@@ -48,7 +50,8 @@ data_science_competitions/
 Each competition directory contains:
 - `README.md` — problem statement, result, models, and key notes
 - `notebooks/` — Jupyter notebooks (cleaned filenames)
-- `data/` — competition datasets *(included where originally committed)*
+- `data/` — competition datasets / submissions *(included where originally committed)*
+- `docs/` — technical reports & reproduction guides *(where applicable)*
 - `slides/` — presentation decks *(where applicable)*
 
 ---
